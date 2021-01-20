@@ -49,22 +49,15 @@ In this we have created a public repository, Web-Mobile-Programming. Added the s
 
 Please refer wiki page.[https://github.com/HarikaGurram/WEB-MobileProgramming/wiki/ICP1](https://github.com/HarikaGurram/WEB-MobileProgramming/wiki/ICP1)
 
-### 7.Fork any existing repository (Ex: https://github.com/angular/angular)
-
-I have forked an existing repository mentioned above.
-
-
-![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture6.png)
-
  
-### 8.Create a branch for your repo and make a pull request
+### 7.Create a branch for your repo and make a pull request
 
 I have created a create text_file for my repo and made a  pull request.
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture7.png)
 
 
-### 9.Create an issue and describe your pull request
+### 8.Create an issue and describe your pull request
 
 I have created an issue and made a pull request to merge with the create text_file file and closed the issue.
 
@@ -75,7 +68,7 @@ I have created an issue and made a pull request to merge with the create text_fi
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture9.png)
 
  
-### 10.Sync both local repositories with the source and documentation folders with the remote repository.
+### 9.Sync both local repositories with the source and documentation folders with the remote repository.
 
 Local repository is up to date with remote repository as we can see both the repositories having same. 
  
@@ -84,5 +77,11 @@ Local repository is up to date with remote repository as we can see both the rep
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture11.png)
 
 
+### 10.Fork any existing repository (Ex: https://github.com/angular/angular)
+
+I have forked an existing repository mentioned above.
+
+
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture6.png)
 
 
