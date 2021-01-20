@@ -47,7 +47,7 @@ In this we have created a public repository, Web-Mobile-Programming. Added the s
 
 ### 6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 
-Please refer wiki page.
+Please refer wiki page.[https://github.com/HarikaGurram/WEB-MobileProgramming/wiki/ICP1](https://github.com/HarikaGurram/WEB-MobileProgramming/wiki/ICP1)
 
 ### 7.Fork any existing repository (Ex: https://github.com/angular/angular)
 
