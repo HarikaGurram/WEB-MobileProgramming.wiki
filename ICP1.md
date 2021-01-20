@@ -68,6 +68,8 @@ I have created a create text_file for my repo and made a  pull request.
 
 I have created an issue. Made changes to the file in main branch and made a pull request to merge with the create text_file file and closed the issue.
 
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture12.png)
+
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture8.png)
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture9.png)
@@ -76,7 +78,6 @@ I have created an issue. Made changes to the file in main branch and made a pull
 ### 10.Sync both local repositories with the source and documentation folders with the remote repository.
 
 Local repository is up to date with remote repository as we can see both the repositories having same. 
-
  
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture10.png)
 
