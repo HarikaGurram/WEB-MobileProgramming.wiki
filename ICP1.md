@@ -66,7 +66,7 @@ I have created a create text_file for my repo and made a  pull request.
 
 ### 9.Create an issue and describe your pull request
 
-I have created an issue. Made changes to the file in main branch and made a pull request to merge with the create text_file file and closed the issue.
+I have created an issue and made a pull request to merge with the create text_file file and closed the issue.
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture12.png)
 
