@@ -61,7 +61,7 @@ I have created a create text_file for my repo and made a  pull request.
 
 I have created an issue and made a pull request to merge with the create text_file file and closed the issue.
 
-![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture12.png)
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture12.PNG)
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP1/Documentation/Picture8.png)
 
