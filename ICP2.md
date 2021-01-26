@@ -20,38 +20,63 @@ The Web page should consist of different HTML classes
 
 The following picture contains three different HTML tags namely Headings, ordered list, unordered list.
 
-------------
+
+
+
 
 The following picture contains different HTML tags namely paragraph, strong, div tags, video element, images.
 
----------
 
-## Output:
 
----
 
-### Task-2: CSS
 
-Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+Output:
+The output of Heading tags, paragraph tags and unordered list.
 
+
+
+The output of ordered list, span elements, strong tags.
+
+
+
+
+
+The output of paragraph, video and Hyperlink
+
+
+
+
+
+Task-2: CSS
+Task 1: Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
 To do this task I have created a new CSS file for adding the recently opened tabs which is as follows
 
----
+
 
 Adding the corresponding CSS in the HTML file and adding the notification and photograph to the HTML file.
------
+
+
+
+
 
 Now, adding the recently opened task using the new CSS file added to HTML file.
 
-----
-## Output:
-----
-### Task 3: Create a 'cube-shaped color grid' using div elements
+
+
+
+
+
+
+Output:
+
+
+Task 2: Create a 'cube-shaped color grid' using div elements
 
 Using the same CSS file which have been designed for the above task, I have written a separate HTML file for displaying the grid colors.
 
----
 
-## Output
------
+
+
+
+Output
