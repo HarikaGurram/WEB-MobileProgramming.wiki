@@ -8,7 +8,7 @@ The main objective of this ICP is to understand the basics of HTML(Hypertext mar
 
 The tasks given under this ICP are divided into HTML task and CSS task.
 
-HTML Task
+###  Task 1: HTML
 
 Create an HTML document named "index.html".
 
@@ -26,12 +26,14 @@ The following picture contains different HTML tags namely paragraph, strong, div
 
 ---------
 
-Output:
+## Output:
 
 ---
 
-Task-2: CSS
-Task 1: Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+### Task-2: CSS
+
+Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+
 
 To do this task I have created a new CSS file for adding the recently opened tabs which is as follows
 
@@ -43,13 +45,13 @@ Adding the corresponding CSS in the HTML file and adding the notification and ph
 Now, adding the recently opened task using the new CSS file added to HTML file.
 
 ----
-Output:
+## Output:
 ----
-Task 2: Create a 'cube-shaped color grid' using div elements
+### Task 3: Create a 'cube-shaped color grid' using div elements
 
 Using the same CSS file which have been designed for the above task, I have written a separate HTML file for displaying the grid colors.
 
 ---
 
-Output
+## Output
 -----
