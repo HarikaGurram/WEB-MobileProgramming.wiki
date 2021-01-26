@@ -30,7 +30,7 @@ The following picture contains different HTML tags namely div & span elements, b
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP2/Index/Images/4.PNG)
 
 
-Output:
+### Output:
 
 The output of Heading tags, unordered list, ordered list and paragraph tags.
 
@@ -44,7 +44,9 @@ The output of div and span elements, block and inline elements, clickable image 
 
 
 
-Task-2: CSS - Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+### Task-2: CSS 
+
+Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
 To do this task I have created a new CSS file for adding the recently opened tabs which is as follows
 
@@ -65,12 +67,14 @@ Now, adding the recently opened task using the new CSS file added to HTML file.
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP2/Google%20Task/Images/5.PNG)
 
 
-Output:
+### Output:
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP2/Google%20Task/Images/Screenshot%20(907).png)
 
 
-Task 3: Create a 'cube-shaped color grid' using div elements
+### Task 3: Grid
+
+Create a 'cube-shaped color grid' using div elements
 
 Using the same CSS file which have been designed for the above task, I have written a separate HTML file for displaying the grid colors.
 
@@ -79,6 +83,6 @@ Using the same CSS file which have been designed for the above task, I have writ
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP2/Grid%20Task/Images/2.PNG)
 
 
-Output
+### Output
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP2/Grid%20Task/Images/Screenshot%20(908).png)
