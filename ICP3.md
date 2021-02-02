@@ -58,7 +58,8 @@ The Style.css is as follows:
 
 Output:
 
-![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/10.PNG)
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/13.PNG)
+
 
 
 
