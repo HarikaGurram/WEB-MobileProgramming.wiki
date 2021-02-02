@@ -28,12 +28,12 @@ Now the algorithm is as follows:
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/6.PNG)
 
 
-When the user chooses his option, then the computer generates a random number within the range of 0 to 1 and the option which is chosen by the user has certain probability and so by looking the probability score the winner alert pops up. The output is as follows.
+When the user chooses his option, then the computer chooses the random option and the option which is chosen by the user has certain probability and so by looking the probability score the computer shows who won and loose the game. The output is as follows.
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/8.PNG)
 
 
-RWD Design:
+# RWD Design:
 
 The task in this phase is to design a mockup page. The link to the sample mockup page: Sample mockup
 
@@ -56,9 +56,12 @@ The Style.css is as follows:
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/12.PNG)
 
 
-Output:
+# Output:
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/13.PNG)
+
+
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/14.PNG)
 
 
 
