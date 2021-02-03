@@ -50,9 +50,6 @@ Step 3&4: Added the images and links and Made changes to featured work
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/11.PNG)
 
-
-The Style.css is as follows:
-
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/12.PNG)
 
 
@@ -62,6 +59,15 @@ The Style.css is as follows:
 
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/14.PNG)
+
+
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/15.PNG)
+
+
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/WEB-ICP3/Documentation/16.PNG)
+
+
+
 
 
 
