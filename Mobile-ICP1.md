@@ -79,6 +79,6 @@ When I set up the main UI, I also actually set up the home UI. I put a button ye
 
 ### Output:
 
-I executed all the files above including the GUI and the logic, and I got to see my app work in the emulator (screenshots below). One of the main problems with this was that the emulator takes a lot of time to start up and it uses up a lot of your computer's RAM. It made frequently checking the output of changes to the GUI after small style changes a bit difficult. Where I mentioned that I tried to overlap pictures in home UI was unsuccessful. The app still functions correctly. The screenshots below show all the functions of the app.
+I executed all the files above including the GUI and the logic, and I got to see my app work in the emulator (screenshots below). The screenshots below show all the functions of the app.
 
 ![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/Mobile-ICP1/Documentation/o.PNG)
