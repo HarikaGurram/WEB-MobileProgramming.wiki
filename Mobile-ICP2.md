@@ -11,7 +11,7 @@ Harika Gurram
 
 # Lesson Overview:
 
-In this ICP, we implement what we learned about views, layouts, and intents to make a pizza ordering app. In the app, you have a main page with the pizza order form. It takes the user inputs (there are alerts for some high and low quantity values) and, when the summary button is clicked, sends that data to the summary activity using an explicit intent. We switch over to the summary activity page, display the shared data using an intent, and its go to order button takes you back using an explicit intent to the fresh order form on the main page. Fill it out again then click the submit button on the main activity to use an implicit intent to pass the summary information to any email client. The most important files are AndroidManifest.xml, MainActivity.java, activity_main.xml, SummaryActivity.java.
+In this ICP, we implement what we learned about views, layouts, and intents to make a pizza ordering app. In the app, you have a main page with the pizza order form. It takes the user inputs (there are alerts for some high and low quantity values) and, when the summary button is clicked, sends that data to the summary activity using an explicit intent. We switch over to the summary activity page, display the shared data using an intent, and its go to order button takes you back using an explicit intent to the fresh order form on the main page. Fill it out again then click the submit button on the main activity to use an implicit intent to pass the summary information to any email client. 
 
 # Programming Elements:
 
