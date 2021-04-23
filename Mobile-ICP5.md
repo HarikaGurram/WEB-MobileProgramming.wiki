@@ -27,7 +27,11 @@ Add ANY ONE OF THE following functionalities to the app:
 
 Log out
 Delete feature
-Source Code:
+
+## Source Code:
+
+## SQlite:
+
 This ICP involves the usage of SQLite database which is an open source embedded database. We were provided with the source code for an application that contains Employee and Employer activity.
 
 The Employer activity consists of the fields like: Company Name, Description and Established date and the Employee activity consists of the fields like:Employee first name, Last name, DOB, Job Role, Joining Date and Company Name.
@@ -58,7 +62,7 @@ We can change the fields with correct information and click on the update button
 
 Then i have performed the delete operation by clicking on the delete button.
 
-Firebase:
+## Firebase:
 
 Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
 
@@ -83,8 +87,40 @@ Once we sign in into the application we can save our name and phone number.
 
 If we forgot our password 'forgot password' option can be used to send necessary details for changing the password to the user.
 
-Optional Work:
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/s1.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/s2.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/s3.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/s4.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/s5.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/f1.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/f2.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/f3.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/f4.PNG)
+
+![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/f5.PNG)
+
+## Output:
+
+![](https://github.com/HarikaGurram/Lab6/blob/master/d/o1.PNG)
+
+![](https://github.com/HarikaGurram/Lab6/blob/master/d/o2.PNG)
+
+![](https://github.com/HarikaGurram/Lab6/blob/master/d/o4.PNG)
+
+
+## Optional Work:
 
 I have created google-services.json file by creating an project in the firebase console and used the JSON file in the android application. While creating the project in the firebase console i have given the same package name that i used in the android application.
 
 The Email id's of the users who performed sign up activity on the application can be seen in the firebase as below:
+
+![](https://github.com/HarikaGurram/WEB-MobileProgramming/blob/main/Mobile-ICP5/Documentation/11.PNG)
