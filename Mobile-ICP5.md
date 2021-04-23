@@ -26,6 +26,7 @@ Open the use case SQLite provided in the source code and understand how the cont
 Add ANY ONE OF THE following functionalities to the app:
 
 Log out
+
 Delete feature
 
 ## Source Code:
@@ -87,6 +88,7 @@ Once we sign in into the application we can save our name and phone number.
 
 If we forgot our password 'forgot password' option can be used to send necessary details for changing the password to the user.
 
+## Code Screenshot:
 
 ![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/s1.PNG)
 
@@ -109,6 +111,7 @@ If we forgot our password 'forgot password' option can be used to send necessary
 ![](https://github.com/HarikaGurram/AWSDOC/blob/master/d/f5.PNG)
 
 ## Output:
+
 
 ![](https://github.com/HarikaGurram/Lab6/blob/master/d/o1.PNG)
 
